@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStart | Frontend Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">TS</span>
+                <span class="logo-text">TechStart</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#overview" class="nav-item active" data-tab="overview">
+                    <span class="icon">📊</span> Overview
+                </a>
+                <a href="#users" class="nav-item" data-tab="users">
+                    <span class="icon">👥</span> Users
+                </a>
+                <a href="#directories" class="nav-item" data-tab="directories">
+                    <span class="icon">📁</span> Folders
+                </a>
+                <a href="#sudo" class="nav-item" data-tab="sudo">
+                    <span class="icon">🛡️</span> Security
+                </a>
+                <a href="#terminal" class="nav-item" data-tab="terminal">
+                    <span class="icon">💻</span> Terminal
+                </a>
+            </nav>
+            <div class="user-badge">
+                <div class="avatar">S2</div>
+                <div class="info">
+                    <span class="name">Student 2</span>
+                    <span class="role">Frontend Lead</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content">
+            <header class="top-bar">
+                <h1 id="page-title">Dashboard Overview</h1>
+                <div class="status-indicator">
+                    <span class="pulse"></span>
+                    Server Online (10.0.0.1)
+                </div>
+            </header>
+
+            <section id="tab-content" class="tab-content">
+                <!-- Content will be injected by script.js -->
+                <div class="loader">Scanning System...</div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
